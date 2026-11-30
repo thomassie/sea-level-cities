@@ -186,7 +186,7 @@
       mekong: { az: 100, relative: true,
         lede: () => `<p>In the Mekong Delta the sea does not need a storm. The land of Ben Tre and Tra Vinh is so low and
           flat that the ordinary high tide already stands above much of it, and salt water pushes up the river arms.</p>`,
-        defence: (c) => `<p>Earth sea dikes and sluice gates hold the tide and the salt back, but we found no documented
+        defence: (c) => `<p>Earth sea dikes and sluice gates hold the tide and the salt back, but I found no documented
           crest heights for the dikes of these two provinces.</p>${(() => { const d = defence(c, 'ba_lai_sluice');
             return d ? `<p>${unconverted(d)}</p>` : ''; })()}`,
         mechanism: (c) => `<p>${cite(imp(c.P, (i) => i.unit === 'households'))}</p>
@@ -195,7 +195,7 @@
       khulna: { az: 10, relative: true,
         lede: () => `<p>On Bangladesh’s southwest coast, by the Sundarbans, people live on islands ringed by embankments:
           the polders, built from the 1960s to keep the tide and the salt off the rice fields.</p>`,
-        defence: () => `<p>The polder embankments are the defence here. We found design rules for them, but no documented
+        defence: () => `<p>The polder embankments are the defence here. I found design rules for them, but no documented
           crest heights for these polders, so the staff does not show one. Cyclones have repeatedly broken them.</p>`,
         mechanism: (c) => `<p>${cite(imp(c.P, (i) => i.unit === 'deaths'))}</p><p>${cite(imp(c.P, (i) => i.value === 2500000))}</p>
           <p>${cite(imp(c.P, (i) => i.kind === 'salinisation'))}</p>` },
@@ -224,7 +224,7 @@
         lede: () => `<p>Majuro is a ring of coral islets around a lagoon, most of them a few hundred metres wide. There is
           no high ground to retreat to: on the capital’s islets in the east, the lagoon and the open ocean lie a short walk
           apart.</p>`,
-        defence: () => `<p>Sea walls guard stretches of the capital’s shore, but we found no documented crest heights for
+        defence: () => `<p>Sea walls guard stretches of the capital’s shore, but I found no documented crest heights for
           them, so the staff does not show one.</p>`,
         mechanism: (c) => `<p>${cite(imp(c.P, (i) => i.unit === 'km² of land'))}</p><p>${cite(imp(c.P, (i) => i.unit === 'households'))}</p>
           <p>${cite(imp(c.P, (i) => i.unit === '% of urban land'))}</p>` },
@@ -458,7 +458,7 @@
                 the FACTS model (<a href="https://doi.org/10.5194/gmd-16-7461-2023">doi:10.5194/gmd-16-7461-2023</a>); Garner
                 et al. 2021, IPCC AR6 Sea Level Projections, version 20210809
                 (<a href="https://doi.org/10.5281/zenodo.5914709">doi:10.5281/zenodo.5914709</a>),
-                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We thank the projection authors for
+                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I thank the projection authors for
                 developing and making the sea-level rise projections available, multiple funding agencies for supporting
                 the development of the projections, and the NASA Sea Level Change Team for developing and hosting the IPCC
                 AR6 Sea Level Projection Tool.</li>
