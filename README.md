@@ -7,7 +7,7 @@ Published to `thomassie/sea-level-cities` (GitHub Pages) by `.github/scripts/pub
 |---|---|
 | `index.html` | Standalone page |
 | `embed-example.html` | The page inside a stand-in host page with hostile styles and a fixed header (test only, noindex) |
-| `slc.js`, `slc.css` | The page: chapters, comparison row, explorer, sources and method |
+| `slc.js`, `slc.css` | The page: chapters, comparison row, explorer, method and sources |
 | `staff.js` | The gauge staff (page-specific) |
 | `block3d.js`, `scrolly.js`, `theme.css`, `locator.js`, `world-50m.json` | Shared code, copied from `site/_shared/` by `tools/sync_shared.py` (`locator.js` draws the place list's locator maps and is loaded on demand if the embed does not list it) |
 | `data/places.json` | One row per place: name, bbox, background facts (`profile`, sourced), `msl_m` (local mean sea level above EGM2008), `mhhw_m`, storms, defences (crest heights as published and above local MSL), documented impacts with sources, labels |

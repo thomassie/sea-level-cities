@@ -318,7 +318,7 @@
         <p class="slc-dek">Where the sea already stands against the land, and how much higher it is projected to stand.</p>
 </header>`}
       <nav class="slc-nav" id="slc-nav" aria-label="On this page">
-        <a href="#slc-overview">The world</a><a href="#slc-places"><span class="slc-nplaces-cap"></span> places</a><a href="#slc-compare-h">All staffs side by side</a><a href="#slc-explore-h">Look up a spot</a><a href="#slc-method-h">Sources and method</a>
+        <a href="#slc-overview">The world</a><a href="#slc-places"><span class="slc-nplaces-cap"></span> places</a><a href="#slc-compare-h">All staffs side by side</a><a href="#slc-explore-h">Look up a spot</a><a href="#slc-method-h">Method and sources</a>
       </nav>
       <section class="slc-overview" id="slc-overview" aria-labelledby="slc-overview-h">
         <h2 id="slc-overview-h">Below the high-tide line</h2>
@@ -424,7 +424,7 @@
         </div>
       </section>
       <section class="slc-method" aria-labelledby="slc-method-h">
-        <h2 id="slc-method-h">Sources and method</h2>
+        <h2 id="slc-method-h">Method and sources</h2>
         ${meta && meta[0] && meta[0].generated_at ? `<p class="slc-updated">Data updated ${d3.utcFormat('%-d %B %Y')(new Date(meta[0].generated_at))}.</p>` : ''}
         <div class="slc-method__cols">
           <div>
